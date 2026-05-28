@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "todoai-8cb8e",
+    "Staging": "todoai-8cb8e"
+  },
+  "targets": {},
+  "etags": {}
+}

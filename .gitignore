@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+*.xcuserdata/
+*.xcuserstate
+
+# Android
+.gradle/
+build/
+local.properties
+
+# Firebase / Node
+node_modules/
+firebase-debug.log
+firebase-debug.*.log
+
+# Local secrets
+.env
+GoogleService-Info.plist
+google-services.json
+ios/TodoAI/Config.xcconfig
+

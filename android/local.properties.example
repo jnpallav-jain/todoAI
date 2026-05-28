@@ -1,0 +1,8 @@
+# Copy this file to local.properties and fill in your values.
+# local.properties is NOT committed to version control.
+
+# Path to your Android SDK
+sdk.dir=/path/to/Android/sdk
+
+# OpenAI API key — get one at platform.openai.com
+OPENAI_API_KEY=sk-...your-key-here...
