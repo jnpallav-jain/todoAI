@@ -22,3 +22,11 @@ GoogleService-Info.plist
 google-services.json
 ios/TodoAI/Config.xcconfig
 
+
+# IDE / tool local settings
+.idea/
+**/.claude/
+*.iml
+
+# Google Cloud SDK (should not be in repo)
+firebase/functions/yes/
